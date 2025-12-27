@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat Penghargaan</title>
+
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+        }
+        .certificate-container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f4f8;
+        }
+        .certificate {
+            width: 100%;
+            height: 100%;
+            max-width: 1022px; /* Ukuran lebar A4 landscape dalam piksel */
+            max-height: 650px;  /* Ukuran tinggi A4 landscape dalam piksel */
+            border: 15px solid #4a4e69;
+            background-color: skyblue;
+            text-align: center;
+            box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.15);
+            position: relative;
+            padding-top:10px;
+        }
+        .certificate h1 {
+            font-size: 3em;
+            color: #4a4e69;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .certificate h2 {
+            font-size: 2.2em;
+            margin-top: 40px;
+            color: #22223b;
+            font-weight: bold;
+        }
+        .certificate h3 {
+            font-size: 1.5em;
+            color: #4a4e69;
+            margin-top: 25px; 
+            font-weight: normal;
+            text-transform: capitalize;
+        }
+        .certificate h4 {
+            font-size: 1.3em;
+            margin-top: 10px;
+            color: #4a4e69;
+        } 
+        .certificate p {
+            font-size: 1.2em;
+            color: #555;
+            margin-top: 20px;
+            letter-spacing: 1px;
+        }
+        .border-decor {
+            width: 500px;
+            height: 2px;
+            background-color: #4a4e69;
+            margin: 30px auto;
+        }
+        .signature {
+            text-align: right;
+            padding-right: 80px;
+        }
+        .signature p {
+            margin-top:-10px;
+            font-size: 1.2em;
+        }
+        .signature .line {
+            border-top: 2px solid #333;
+            width: 220px;
+            margin: 0 auto;
+        }
+        canvas{
+            margin-top:-10px;
+            margin-bottom:5px;
+        }
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 400px;
+            height: 400px;
+            background-color: rgba(74, 78, 105, 0.05);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .buttons {
+            margin-top: 30px;
+            text-align: center;
+        }
+        .buttons button {
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 1.2em;
+            cursor: pointer;
+            border: none;
+            background-color: #4a4e69;
+            color: white;
+            border-radius: 5px;
+        }
+        @media print {
+            body, html {
+                margin: 0;
+                padding: 0;
+                width: 100%;
+                height: 100%;
+            }
+            .certificate-container {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+            .certificate {
+                width: 297mm; /* Lebar A4 landscape dalam mm */
+                height: 100mm; /* Tinggi A4 landscape dalam mm */
+                max-width: 100%;
+                max-height: 100%;
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+            @page {
+                size: A4 landscape;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+                            <div class="certificate-container">
+        <div class="certificate">
+            <div class="watermark"></div>
+            <h1>Sertifikat Penghargaan</h1>
+            <p>Diberikan Kepada</p>
+            <div class="border-decor"></div>
+            <h2>Satria Farel</h2>
+            <p>Atas dedikasi dan kontribusi dalam acara</p>
+            <h3>LKS UI/UX Designer</h3>
+            <p>Diselenggarakan pada</p>
+            
+            <h4>2024-11-26</h4>
+            
+            <div class="signature">
+                <p>Penyelenggara</p>
+                <p style="margin-top:100px;"><strong>Nurhayatul Fadillah S.Pd</strong></p>
+            </div>
+        </div>
+    </div>
+    </html>
