@@ -66,5 +66,5 @@ Project ini dibuat sebagai latihan pengembangan aplikasi web untuk memahami kons
 
 ## 👨‍💻 Author
 
-**Farel (Kishi)**
+**Satria Farel (Kishi)**
 Student & Web Developer
